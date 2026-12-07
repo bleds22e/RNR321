@@ -70,7 +70,12 @@ What does this plot tell us?
 
 While the `specaccum()` function gives us the data site by site so we can plot the species accumulation curve, we can use the `specpool()` function to find our overall values, both for *observed* species richness and our estimated species richness.
 
-The output of `specpool()` will give us the estimates from several different estimators. We are going to use the `chao` estimator.
+The output of `specpool()` will give us the estimates from several different estimators.
+
+- The values in the `Species` column is our observed number of species.
+- The other values (i.e., `chao`, `jack1`, `boot`) are estimated species richness using different methodology and their respective standard errors.
+
+We are going to use the `chao` estimator for our estimated species richness ($\hat{S}$).
 
 ```{r}
 BCI_richness <- specpool(BCI)
@@ -101,9 +106,12 @@ First, we will need to make sure that the range of the y-axis on the plot goes h
 
 We can then use the `abline()` function to add a horizontal line. We set the `h` argument equal to the estimated richness value. We can also change the color of this line by setting the `col` argument.
 
-One quirky thing about plotting this way is that both lines of code have to be run together for the plot to successfully be created. The easiest way to do this is by hitting the green run arrow on the code chunk.
+One quirky thing about plotting this way is that both lines of code have to be run together for the plot to successfully be created.
+
+The easiest way to do this is by hitting the green run arrow on the code chunk.
 
 ```{r}
+# run by clicking the green arrow to avoid errors
 plot(BCI_sac, ylim = c(0, BCI_estimated + 5))
 abline(h = BCI_estimated, col = "red")
 ```

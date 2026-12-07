@@ -30,7 +30,7 @@ Write R code to successfully answer each question below or write text to success
 
 ### Due Date
 
-May 11 at midnight MST
+Dec 14 at midnight MST
 
 ------------------------------------------------------------------------
 
@@ -55,6 +55,7 @@ For our first community in this assignment, we are going to use a *site x specie
 2.  Use the `read.csv()` function to bring in the SCR trail camera data (called `SCR_camera_data.csv`)
 
 ```{r}
+# your file path will not include "../data_raw/"
 scr <- read.csv("../data_raw/SCR_camera_data.csv")
 ```
 
@@ -66,6 +67,7 @@ scr <- read.csv("../data_raw/SCR_camera_data.csv")
 
 ```{r}
 # optional space for code
+head(scr)
 ```
 
 4.  Use the `specaccum()` function to prep the data for the species accumulation curve.
@@ -109,7 +111,7 @@ scr_estimated
 scr_estimated - scr_observed
 ```
 
-10. Now, let's add our estimated species richness to our species accumulation curve. Remember to set the y-axis range appropriately and to run the `plot()` and `abline()` functions togther.
+10. Now, let's add our estimated species richness to our species accumulation curve. Remember to set the y-axis range appropriately and to run the `plot()` and `abline()` functions together.
 
 ```{r}
 plot(scr_sac, ylim = c(0, scr_estimated + 5))
@@ -125,6 +127,7 @@ abline(h = scr_estimated, col = "red")
 12. Now, bring in the data for our second community, fish species from the Doubs River in France.
 
 ```{r}
+# your file path will not include "../data_raw/"
 fish <- read.csv("../data_raw/Doubs_fish.csv")
 ```
 

@@ -31,7 +31,7 @@ Write R code to successfully answer each question below or write text to success
 
 ### Due Date
 
-May 11 at midnight MST
+Dec 14 at midnight MST
 
 ------------------------------------------------------------------------
 
@@ -61,7 +61,7 @@ scr <-
 
 3.  How many sites were surveyed? How many species were seen? You can either look in the environment or use code to answer these.
 
-*Sites*: 
+*Sites*:
 
 *Species*:
 
@@ -112,7 +112,7 @@ scr_estimated
 
 10. Now, let's add our estimated species richness to our species accumulation curve.
 
-Remember to set the y-axis range appropriately and to run the `plot()` and `abline()` functions toegther.
+Remember to set the y-axis range appropriately and to run the `plot()` and `abline()` functions together.
 
 ```{r}
 
